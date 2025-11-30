@@ -1,0 +1,1 @@
+export default function SalesTracker(){ return <h1>Dashboard Placeholder</h1>; }
